@@ -13,7 +13,11 @@ pub struct PortForwardManager {
 }
 
 impl PortForwardManager {
-    pub fn new() -> Self { Self { tunnels: Vec::new() } }
+    pub fn new() -> Self {
+        Self {
+            tunnels: Vec::new(),
+        }
+    }
     pub fn create_tunnel(&mut self, name: &str, r_host: &str, l_port: u16, r_port: u16) {
         self.tunnels.push(SshTunnel {
             name: name.into(),
