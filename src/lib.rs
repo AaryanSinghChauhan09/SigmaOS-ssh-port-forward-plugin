@@ -124,9 +124,13 @@ pub fn bound_ports(ss_output: &str) -> Vec<u16> {
         if cols.is_empty() {
             continue;
         }
-        if let Some((_, port)) = cols[0].rsplit_once(':') {
-            if let Ok(p) = port.parse() {
-                out.push(p);
+        // local address column is the first token containing ':'
+        for col in &cols {
+            if let Some((_, port)) = col.rsplit_once(':') {
+                if let Ok(p) = port.parse::<u16>() {
+                    out.push(p);
+                    break;
+                }
             }
         }
     }
