@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct SshTunnel {
     pub name: String,
