@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ssh-port-forward-plugin-maintenance
-description: Maintain SigmaOS-ssh-port-forward-plugin (system): SSH port-forward manager plugin
+description: "Maintain SigmaOS-ssh-port-forward-plugin (system): SSH port-forward manager plugin"
 ---
 
 # SigmaOS-ssh-port-forward-plugin Maintenance & Parity Skill
