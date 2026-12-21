@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 1 source file(s), ~315 non-empty LOC
 - **Tests:** none detected
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-ssh-server`
+
+Thin scaffold/placeholder consolidated into SigmaOS-ssh-server (working implementation); repo archived (reversible via unarchive).
+
 ## Build & Test
 
 ```sh
