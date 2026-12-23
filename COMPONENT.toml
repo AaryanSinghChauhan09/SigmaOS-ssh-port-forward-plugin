@@ -2,6 +2,7 @@
 name = "SigmaOS-ssh-port-forward-plugin"
 tier = 3
 description = "SSH port-forward manager plugin"
+license = "GPL-3.0-or-later"
 contracts = ['ssh-port-forwarder', 'tunnel-manager', 'dynamic-socks-proxy']
 upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/sigmaos-port-forward-plugin']
 
