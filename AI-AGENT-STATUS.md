@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 1 source file(s), ~315 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 2
-- **Last commit:** chore: normalize maturity status vocabulary; regen agent status (2026-12-23)
+- **Last commit:** skills: add Kali Linux benchmarks to parity skill (2026-12-24)
 - **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
