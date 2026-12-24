@@ -10,7 +10,7 @@ Apply this skill when aligning `SigmaOS-ssh-port-forward-plugin` (`Security, San
 ## 1. Domain Parity Benchmarks (Internal Reference Only)
 
 - **Debian Benchmark:** Debian Hardening (`-fPIE`, `_FORTIFY_SOURCE=3`, AppArmor/Landlock) and Tails/Parrot ephemeral `/run` live hardening
-- **Linux Mint Benchmark:** Linux Mint `mintnanny`/firewall (`ufw`) sane defaults and zero-prompt-clutter security hygiene
+- **Linux Mint Benchmark:** Fedora SELinux enforcing, Qubes `qrexec`/compartment isolation, and Linux Mint `ufw` sane defaults
 - **Contract:** `provides`: none · `depends_on`: none
 
 ## 2. Packaging, FHS & Identity Rules
